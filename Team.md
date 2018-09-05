@@ -9,5 +9,5 @@
 |Maria Galenko| PR/Publications|[Facebook](https://www.facebook.com/mashasmetana)|
 |Anita Bakieva|Publications|[Facebook](https://www.facebook.com/anita.bakaeva)|
 |Dan Permakov|Media|[Facebook](https://www.facebook.com/danila.permyakov)|
-|Valery Voskobovich| SDK development lead|[LinkedIn](https://www.linkedin.com/in/valeryvaskabovich/)|
+|Valery Vaskabovich| SDK development lead|[LinkedIn](https://www.linkedin.com/in/valeryvaskabovich/)|
 |Vasilisa Versus|Web/Bots development lead|[Github](https://github.com/dcversus)|
