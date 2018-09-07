@@ -5,7 +5,7 @@
 |Nikita Murashov| Project/Community Management|[LinkedIn](https://www.linkedin.com/in/nikita-murashov-17255849/)|
 |Yuri Voronov| Art/Design |[Artstation](https://www.artstation.com/merlinart/)|
 |Konstantin Kysel| UX/Design|[LinkedIn](https://www.linkedin.com/in/konstantinkisel/)|
-|Evgenia Kareva| UX/Design||[LinkedIn](https://www.linkedin.com/in/eugeniya-kareva/)|
+|Evgenia Kareva| UX/Design|[LinkedIn](https://www.linkedin.com/in/eugeniya-kareva/)|
 |Maria Galenko| PR/Publications |[Facebook](https://www.facebook.com/mashasmetana)|
 |Anita Bakieva| Marketing |[Facebook](https://www.facebook.com/anita.bakaeva)|
 |Dan Permakov| Bounty |[Facebook](https://www.facebook.com/danila.permyakov)|
