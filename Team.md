@@ -1,6 +1,6 @@
 |Name | Position | Social Link|
 |-----|----------|----------|
-|Alexander Vasilenka| Founder/Product |[LinkedIn](https://www.linkedin.com/in/alexander-vasilenko-21788b22)|
+|Alexander Vasilenka| Founder/Product |[LinkedIn](https://www.linkedin.com/in/alex-vasilenka-21788b22/)|
 |Evgeniy Khata| Founder/Finance |[LinkedIn](https://www.linkedin.com/in/gene-xata-8b1b9816/)|
 |Nikita Murashov| Project/Community Management|[LinkedIn](https://www.linkedin.com/in/nikita-murashov-17255849/)|
 |Yuri Voronov| Art/Design |[Artstation](https://www.artstation.com/merlinart/)|
