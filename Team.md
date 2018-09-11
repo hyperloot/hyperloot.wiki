@@ -1,5 +1,5 @@
 |Name | Position | Nickname | Social Link|
-|-----|----------|----------|----------|
+|-----|----------|--------|----------|
 |Alexander Vasilenka| Founder/Product | Herzblut | [LinkedIn](https://www.linkedin.com/in/alex-vasilenka-21788b22/)|
 |Evgeniy Khata| Founder/Finance | cybertrust |[LinkedIn](https://www.linkedin.com/in/gene-xata-8b1b9816/)|
 |Nikita Murashov| Project/Community Management| PonyUnicorn |[LinkedIn](https://www.linkedin.com/in/nikita-murashov-17255849/)|
