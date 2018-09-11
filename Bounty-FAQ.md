@@ -17,10 +17,10 @@ We are already operating at high velocity: we’ve prototyped the tokenization p
 
 ## How I get free HLT tokens?
 
-1.Go and chat with [@HyperlootAirdropBot](https://t.me/HyperlootAirdropBot)
-2.Set you ETH wallet address
-3.Do more missions, get more HLT token
-4.All rewards will be distributed on 15th of February, 2019
+1. Go and chat with [@HyperlootAirdropBot](https://t.me/HyperlootAirdropBot)
+1. Set you ETH wallet address
+1. Do more missions, get more HLT token
+1. All rewards will be distributed on 15th of February, 2019
 
 ## What is the AirDrop ChatBot?
 
