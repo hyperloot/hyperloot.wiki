@@ -1,5 +1,3 @@
-# Terms & Conditions
-
  
 ## /telegram Join us on Telegram chat ✅ 
 * join our Telegram channel @hyperloot, with a real name account. Ask any question or just say something good about the project. Stay with us till New Year eve and get REWARD = 2 HLT Limited to 15,000 Telegram bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
