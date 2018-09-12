@@ -1,7 +1,3 @@
- 
-## /telegram Join us on Telegram chat ✅ 
-* join our Telegram channel @hyperloot, with a real name account. Ask any question or just say something good about the project. Stay with us till New Year eve and get REWARD = 2 HLT Limited to 15,000 Telegram bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
-
 ## /discord Join us on Discord channel ✅ 
 * join our Discord channel @Hyperloot. Ask any question or just say something good about the project. 
 Stay with us till New Year eve. You get REWARD = 2 HLT Limited to 15,000 Discord bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
@@ -17,6 +13,9 @@ Stay with us till New Year eve. You get REWARD = 2 HLT Limited to 15,000 Discord
 
 ## /steemitpost Make a post about the Hyperloot in Steemit ✅ REWARD = 15 HLT
 * do a quality post about HyperLoot for 500 characters, and post Steemit. It needs to be supportive of the project and include the links to the website, github and telegram channel. You get REWARD = 15 HLT Only first 1,000 steemit bounties submitted, will used for allocation. It means that if you are 1,001 inside telegram bot ranking, you will not get the reward. Check telegram bot #submits, before submitting. We will do manual check of the link quality and # characters, before approving your bounty. Your text needs to be 70% original!
+
+## /telegram Join us on Telegram channel ✅ 
+* join our Telegram channel @hyperlootnews, with a real name account. Ask any question or just say something good about the project. Stay with us till New Year eve and get REWARD = 2 HLT Limited to 15,000 Telegram bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
 
 ## /reddit Subscribe to Hyperloot on Reddit ✅ REWARD = 4 HLT
 * We love Reddit users. Post about HyperLoot, our code or technology on Reddit. min 75 characters. Need to say something good about the project and provide links to our GitHub account. You get REWARD = 4 HLT Limited to 15,000 Telegram bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
