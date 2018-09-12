@@ -15,7 +15,7 @@ Stay with us till New Year eve. You get REWARD = 2 HLT Limited to 15,000 Discord
 ## /bitcointalk BitconTalk Post about Hyperloot with link to our ANN ✅ REWARD = 2 HLT
 * Do a good post about the HyperLoot project, with a link to HyperLoot bitcointalk ANN thread. 50 characters minimum. After done, submit your link. After manual confirmation, you get REWARD = 2 HLT Limited to 15,000 Telegram bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
 
-/steemitpost Make a post about the Hyperloot in Steemit ✅ REWARD = 15 HLT
+## /steemitpost Make a post about the Hyperloot in Steemit ✅ REWARD = 15 HLT
 * do a quality post about HyperLoot for 500 characters, and post Steemit. It needs to be supportive of the project and include the links to the website, github and telegram channel. You get REWARD = 15 HLT Only first 1,000 steemit bounties submitted, will used for allocation. It means that if you are 1,001 inside telegram bot ranking, you will not get the reward. Check telegram bot #submits, before submitting. We will do manual check of the link quality and # characters, before approving your bounty. Your text needs to be 70% original!
 
 ## /reddit Subscribe to Hyperloot on Reddit ✅ REWARD = 4 HLT
@@ -27,10 +27,10 @@ Stay with us till New Year eve. You get REWARD = 2 HLT Limited to 15,000 Discord
 ## /redditpost Post in Reddit ✅  REWARD = 20 HLT
 * We LOVE reddit. If you go to Reddit and do a good post about HyperLoot Protocol in any of the well-known game development sub-reedits. Min 250 characters. Include the links to either of our website, telegram, discord or github. You get REWARD = 20 HLT Limited to 15,000 Telegram bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting. We will do manual check of the link quality and # characters, before approving your bounty. Your text needs to be 70% original!
 
-/video Video review to the project in your personal vlog ✅ REWARD = 100 HLT
+## /video Video review to the project in your personal vlog ✅ REWARD = 100 HLT
 * Do a short video about HyperLoot on Twitch or YouTube. Put links to HyperLoot website, and social media channels below the video, and submit us the link for verification. After verification, you will be REWARDED 100 HLT. Limited to 1,000 Video bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
 
-/gamedev Game Developer with min 2 years of experiecne ✅ REWARD = 50 HLT
+## /gamedev Game Developer with min 2 years of experiecne ✅ REWARD = 50 HLT
 * if you worked for game developer for more then 2 year and you can proof that. We will reward you 50 HLT. you will need to send us the linkedin profile, and fill in application form. All fields in the application form, needs to be filled-in, to be qualified. We will check your profile manually before approving. You can be in IT, marketing, business development or any other function. Limited to first 500 gamed bounties submitted. 
 
 ## /integration Game Integration Bounty ($1000 for integrating first 50 games with Hyperloot SDK) ✅ REWARD = 5000 HLT
