@@ -26,8 +26,8 @@ Stay with us till New Year eve. You get REWARD = 2 HLT Limited to 15,000 Discord
 ## /blogpost Prepare Hyperloot project overview and post it on your blog, website or other channel ✅ REWARD = 15 HLT
 * If you do a post on HyperLoot for 500+ characters, and post it on your website, blog or quality online media. We will generate you the link with UTN personal code. it needs to be imbedded inside your blog for the post to qualify. You will need to send us your http link. You get REWARD = 15 HLT Limited to 15,000 Telegram bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting. We will do manual check of the link quality and # characters, before approving your bounty. Your text needs to be 70% original!
  
-## /redditpost Post in Reddit ❌ REWARD = 20 HLT
+## /redditpost Post in Reddit ✅  REWARD = 20 HLT
 * We LOVE reddit. If you go to Reddit and do a good post about HyperLoot Protocol in any of the well-known game development sub-reedits. Min 250 characters. Include the links to either of our website, telegram, discord or github. You get REWARD = 20 HLT Limited to 15,000 Telegram bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting. We will do manual check of the link quality and # characters, before approving your bounty. Your text needs to be 70% original!
 
-## /integration Game Integration Bounty ($1000 for integrating first 50 games with Hyperloot SDK) ❌ REWARD = 5000 HLT
+## /integration Game Integration Bounty ($1000 for integrating first 50 games with Hyperloot SDK) ✅ REWARD = 5000 HLT
 * if you own a video game that qualifies for HyperLoot integration, you can earn $1000 in HLT tokens. You need to fill in the form, and submit it. After integrating your game with Hyperloot through SDK, we will allocate. Limited to the first 250 game submits. One person can only submit one game. Token allocation will be done after integration completed."
