@@ -11,9 +11,6 @@ Stay with us till New Year eve. You get REWARD = 2 HLT Limited to 15,000 Discord
 ## /twitter Follow Twitter and Re-tweet HyperLoot pinned tweet ✅ REWARD = 2 HLT
 * follow @HyperLoot on Twitter and re-tweet our PIN MESSAGE. Stay with us till New Year eve and get REWARD = 2 HLT. Limited to 15,000 Twitter bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
 
-## /facebook Subscribe, like and repost HyperLoot pin message ✅ REWARD = 3 HLT
-* like us on Facebook @HyperLoot, subscribe and repost our PIN message. Stay subscribed till New Year and get REWARD = 3 HLT Limited to 15,000 Facebook bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check /list on via @HyperLootAirDropBot, before submitting.
-
 ## /linkedin Follow Hyperloot on LinkedIn page ✅ REWARD = 1 HLT
 * if you have LinkedIn you earn HLT. Follow us on LinkedIn, Stay with us till New Year and get REWARD = 1 HLT Limited to 10,000 LinkedIn bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
 
