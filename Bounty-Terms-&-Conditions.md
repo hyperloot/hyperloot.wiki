@@ -29,7 +29,7 @@ Stay with us till New Year eve. You get REWARD = 2 HLT Limited to 15,000 Discord
 ## /video Video review to the project in your personal vlog ✅ REWARD = 100 HLT
 * Do a short video about HyperLoot on Twitch or YouTube. Put links to HyperLoot website, and social media channels below the video, and submit us the link for verification. After verification, you will be REWARDED 100 HLT. Limited to 1,000 Video bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
 
-## /gamedev Game Developer with min 2 years of experiecne ✅ REWARD = 50 HLT
+## /gamedev Game Developer with min 2 years of experience ✅ REWARD = 50 HLT
 * if you worked for game developer for more then 2 year and you can proof that. We will reward you 50 HLT. you will need to send us the linkedin profile, and fill in application form. All fields in the application form, needs to be filled-in, to be qualified. We will check your profile manually before approving. You can be in IT, marketing, business development or any other function. Limited to first 500 gamed bounties submitted. 
 
 ## /integration Game Integration Bounty ($1000 for integrating first 50 games with Hyperloot SDK) ✅ REWARD = 5000 HLT
