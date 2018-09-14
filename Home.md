@@ -1,1 +1,3 @@
-Welcome to the Starter-Pack wiki!
+Welcome to my Wiki pages!
+
+Use the bar on the right for navigation.
