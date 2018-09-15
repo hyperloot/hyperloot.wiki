@@ -3,13 +3,13 @@
 Stay with us till New Year eve. You get REWARD = 2 HLT Limited to 15,000 Discord bounties submitted. It means that if you are #15000+1 submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
 
 ## /twitter Follow Twitter and Re-tweet HyperLoot pinned tweet ✅ REWARD = 1 HLT
-* follow @HyperLoot on Twitter and re-tweet our PIN MESSAGE. Stay with us till New Year eve and get REWARD = 2 HLT. Limited to 15,000 Twitter bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
+* follow @HyperLoot on Twitter and re-tweet our PIN MESSAGE. Stay with us till New Year eve and get REWARD = 2 HLT. Limited to 15,000 Twitter bounties submitted. It means that if you are #15,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
 
 ## /linkedin Follow Hyperloot on LinkedIn page ✅ REWARD = 1 HLT
-* if you have LinkedIn you earn HLT. Follow us on LinkedIn, Stay with us till New Year and get REWARD = 1 HLT Limited to 10,000 LinkedIn bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
+* if you have LinkedIn you earn HLT. Follow us on LinkedIn, Stay with us till New Year and get REWARD = 1 HLT Limited to 10,000 LinkedIn bounties submitted. It means that if you are #10,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
 
 ## /bitcointalk BitconTalk Post about Hyperloot with link to our ANN ✅ REWARD = 2 HLT
-* Do a good post about the HyperLoot project, with a link to HyperLoot bitcointalk ANN thread. 50 characters minimum. After done, submit your link. After manual confirmation, you get REWARD = 2 HLT Limited to 15,000 Telegram bounties submitted. It means that if you are #1,001+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
+* Do a good post about the HyperLoot project, with a link to HyperLoot bitcointalk ANN thread. 50 characters minimum. After done, submit your link. After manual confirmation, you get REWARD = 2 HLT Limited to 1500 Telegram bounties submitted. It means that if you are #1,501+ submit, you will not get the reward. Check #submits on via HyperLootAirDropBot, before submitting.
 
 ## /steemitpost Make a post about the Hyperloot in Steemit ✅ REWARD = 15 HLT
 * do a quality post about HyperLoot for 500 characters, and post Steemit. It needs to be supportive of the project and include the links to the website, github and telegram channel. You get REWARD = 15 HLT Only first 1,000 steemit bounties submitted, will used for allocation. It means that if you are 1,001 inside telegram bot ranking, you will not get the reward. Check telegram bot #submits, before submitting. We will do manual check of the link quality and # characters, before approving your bounty. Your text needs to be 70% original!
