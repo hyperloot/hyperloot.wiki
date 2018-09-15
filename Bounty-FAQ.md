@@ -5,7 +5,7 @@ A bounty program is a way for community to help us spread awareness and improve 
 ## How to Participate?
 
 Go talk to Hyper, our [Airdrop bot](https://t.me/HyperlootAirdropBot). Type in “start”, our bot will guide you
-Complete Bounty as many challenges as you can. The more you do the more HLT tokens you earn. Maximum bounty per person  5,203 HLT or  $1,302.00, if all 13 assignments successfully completed
+Complete Bounty as many challenges as you can. The more you do the more HLT tokens you earn. Maximum bounty per person  5,207 HLT or  $1,302.00, if all 12 assignments successfully completed
 Submit your Ethereum wallet address and other details, tokens will be distributed on 15th of February, 2019
 Terms are limited to first 30,000 telegram users, hurry up as the Bounty will run out soon.
 
@@ -44,7 +44,7 @@ Airdrop is a process of providing a part of token supply to the early adopters.
 
 ## How many tokens can i get? 
 
-You can earn up to 5,203 HLT or  $1,302.00
+You can earn up to 5,207 HLT or  $1,302.00
 
 ## How much is the token worth? 
 
