@@ -8,7 +8,7 @@
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/nm.png)| Nick Murashov| Co-founder / Management| 10+ of IT project management experience |[LinkedIn](https://www.linkedin.com/in/nikita-murashov-17255849/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/vva.png)| Valery Vaskabovich| Co-founder / CTO |10+ years in IT & game development|[LinkedIn](https://www.linkedin.com/in/valeryvaskabovich/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/au.png)| Alex Uglovs| Marketing & BizDev| Decentralized Games, SONM |[LinkedIn](https://www.linkedin.com/in/uglovs/)|
-|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Julia Su| China Market | 10+ years of experience in Chinese market bizdev |[hidden|
+|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Julia Su| China Market | 10+ years of experience in Chinese market bizdev |hidden|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/uv.png)| Yuri Voronov| Art / Design | Yuriy |[Artstation](https://www.artstation.com/merlinart/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/kk.png)| Konstantin Kysel| UX / Design| Konstantin |[LinkedIn](https://www.linkedin.com/in/konstantinkisel/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/ek.png)| Evgenia Kareva| UX / Design| |[LinkedIn](https://www.linkedin.com/in/eugeniya-kareva/)|
