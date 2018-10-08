@@ -12,10 +12,10 @@
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/uv.png)| Yuri Voronov| Art / Design | Yuriy |[Artstation](https://www.artstation.com/merlinart/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/kk.png)| Konstantin Kysel| UX / Design| Konstantin |[LinkedIn](https://www.linkedin.com/in/konstantinkisel/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/ek.png)| Evgenia Kareva| UX / Design| |[LinkedIn](https://www.linkedin.com/in/eugeniya-kareva/)|
-|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/mg.png)| Maria Galenko| Marketing | smetana |[Facebook](https://www.facebook.com/mashasmetana)|
+|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/mg.png)| Maria Galenko| Marketing | |[Facebook](https://www.facebook.com/mashasmetana)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/ab.png)| Anita Bakieva| Marketing | |[Facebook](https://www.facebook.com/anita.bakaeva)|
-|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/dp.png)| Dan Permyakov| Bounty | mr_grechka |[Facebook](https://www.facebook.com/danila.permyakov)|
-|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/vv.png)| Vasilisa Versus| Web / Bots | dcversus |[Github](https://github.com/dcversus)|
+|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/dp.png)| Dan Permyakov| Bounty | |[Facebook](https://www.facebook.com/danila.permyakov)|
+|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/vv.png)| Vasilisa Versus| Web / Bots | |[Github](https://github.com/dcversus)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/dg.png)| Dmitry Gogolev| Smart contracts | |[Github](https://github.com/gogolevdms)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/ai.png)| Andry Ivannikov| Marketplace | |hidden|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Alexander Sternik| QA | |[Github](https://github.com/orgs/hyperloot/people/SAEagle)|
