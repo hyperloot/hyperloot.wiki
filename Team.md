@@ -1,7 +1,7 @@
-| Photo | Name | Position | Discord | Link |
+| Photo | Name | Position | Description | Link |
 |----|-----|------|------|----------|
-|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Alex Vasilenka |Co-founder / Product |15+ years of game development expertise | [LinkedIn](https://www.linkedin.com/in/alex-vasilenka-21788b22/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Evgeniy Khata |CEO / Acceleration |ex-BCG, KPMG, serial entrepreneur |[LinkedIn](https://www.linkedin.com/in/gene-xata-8b1b9816/)|
+|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Alex Vasilenka |Co-founder / Product |15+ years of game development expertise | [LinkedIn](https://www.linkedin.com/in/alex-vasilenka-21788b22/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Marcelo Garcia |HyperLoot Foundation |Crypto Explorers, UN, TEDx, World Economic Forum |[LinkedIn](https://www.linkedin.com/in/marcelogarcia/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Sam Mcculloch |Strategy & BizDev |Ex-USA army special forces |[LinkedIn](https://www.linkedin.com/in/ssmcculloch/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Misha Granin| Community Management | NEM Foundation, Sri Sri Yoga, 20+ years in IT development|[LinkedIn](https://www.linkedin.com/in/granin/)|
