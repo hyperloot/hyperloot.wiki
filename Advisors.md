@@ -9,4 +9,5 @@
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/ave.png)| Andrei Veressov | Bright Law |Member of the Estonian BAR association. Founder of Bright Law. Over 15 years' hands-on experience of dealing with corporate and investment legal issues. |[LinkedIn](https://www.brightlaw.ee/#rec48346398)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Charles | hidden | |hidden|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Phillip | hidden | |hidden|
-|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Ariel | hidden | Serial entrepreneur & green energy investor |hidden|
+|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Rob | hidden | |hidden|
+|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Conrad | hidden | |hidden|
