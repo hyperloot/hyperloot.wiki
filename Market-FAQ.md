@@ -15,10 +15,10 @@ Our go to market strategy is esports betting with in-game assets.    Betting nee
 
 Our go to market plan consists of four elements:
  
-a.	First, we start with emission in-game assets and intend to create an attractive catalogue of digital offerings. This will be done through attracting indie game developers, integrating existing blockchain games, various collectibles and virtual reality & 3D assets. 
-b.	Second, we integrate first crypto auction for ERC20 and ERC721 tokens and will initiate integration plan with any other marketplace that would want to integrate with us.
-c.	Third, we launch barter exchange app for distribution via Apple Store and Google Play, of zero fee in-game assets between gamers where property rights are managed on Ethereum blockchain (and not centralized how it currently done today), targeting gamer hangouts and similar web portals. No fiat or crypto currency will be viable (NOT sure if we want to write the later) 
-d.	Fourth we launch an Esport betting with in-game assets and Hyperloot banking operations.
+* First, we start with emission in-game assets and intend to create an attractive catalogue of digital offerings. This will be done through attracting indie game developers, integrating existing blockchain games, various collectibles and virtual reality & 3D assets. 
+* Second, we integrate first crypto auction for ERC20 and ERC721 tokens and will initiate integration plan with any other marketplace that would want to integrate with us.
+* Third, we launch barter exchange app for distribution via Apple Store and Google Play, of zero fee in-game assets between gamers where property rights are managed on Ethereum blockchain (and not centralized how it currently done today), targeting gamer hangouts and similar web portals. No fiat or crypto currency will be viable (NOT sure if we want to write the later) 
+* Fourth we launch an Esport betting with in-game assets and Hyperloot banking operations.
 
 ## What is your business strategy?
 
