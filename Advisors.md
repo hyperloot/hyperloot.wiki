@@ -2,7 +2,6 @@
 |----|-----|------|------|----------|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/zh.png)| Zach Hamilton | Airfoil Capital | First investor into Ripple Labs, General Crypto, Venture51 | [LinkedIn](https://www.linkedin.com/in/zachhamilton/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/cs.png)| Coast Sullenger |GAIA Family Office |Geneva Polo Club, Lombard Odier & Cie |[LinkedIn](https://www.linkedin.com/in/coast-sullenger-444105b0/)|
-|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/cg.png)| Chandler Guo |BitBank |BitAngles, CHBTC, Fcoin, ETC/Bitshares whale |[LinkedIn](https://www.linkedin.com/in/chandler-guo-151681b7/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/ts.png)| Thomas J. Stieger | Carraigmore Group | Hess Family Office, United Water Group|[LinkedIn](https://www.linkedin.com/in/tstieger/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/sf.png)| Scott Freeman | C2CX | CEO of the China-based IT Group and C2CX, a 3rd generation digital assets exchange based in Shanghai, China.  |[LinkedIn](https://www.linkedin.com/in/scott-freeman/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| George Kwang | dAlchemy | |[LinkedIn](https://www.linkedin.com/in/george-h-727a5693/)|
