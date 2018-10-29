@@ -75,7 +75,7 @@ There are many types of scams.  One is that buyer pays for digital assets with c
 We will not have an ICO.  There will be a private placement of HLT tokens to selected group of accredited investors, expected in the end of November, 2018.     
 
 
-Why would developers need blockchain based in-game assets?   
+## Why would developers need blockchain based in-game assets?   
 
 Tokenized  in-game items retain value and can be traded cross-game. That might sound like a bunch of gibberish, so let’s get down to it. 
 
