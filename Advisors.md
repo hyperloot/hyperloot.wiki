@@ -7,7 +7,3 @@
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/gk.png)| George Kwang | dAlchemy |Experienced investor and advisor in the blockchain space. Apple, Accenture, AIDS Healthcare Foundation, Cofound.it, dAlchemy|[LinkedIn](https://www.linkedin.com/in/george888/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/ave.png)| Andrei Veressov | Bright Law |Member of the Estonian BAR association. Founder of Bright Law. Over 15 years' hands-on experience of dealing with corporate and investment legal issues. |[LinkedIn](https://www.brightlaw.ee/#rec48346398)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/ec.png)| Antony Conrad | Decade Later Consulting | An avid gamer and an MBA graduate, Anthony is making HyperLoot happen in both Americas. | [LinkedIn](https://www.linkedin.com/in/canthonyconrad/)|
-|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Charles | hidden | |hidden|
-|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Phillip | hidden | |hidden|
-|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/default.png)| Rob | hidden | |hidden|
-
