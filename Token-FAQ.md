@@ -11,7 +11,7 @@ The combined valuation of all HLT in circulation at any given time period consis
 * First, the combined value of all HLT locked up, for the purchases of MasterNodes via HLTM master node token.
 * Second, the combined value of all HLT tokens staked for the purposes of in-game asset emmision.  
 * Third, the combined value of p2p clearing&settlement partners that may want to provide financial liquidity to the global p2p marketplace.  
-* Fourth, the size of transactions that will take place on Hyperloot layer over Ethereum.  These can be: (exchange, barter, loan, collateral, betting custody).  
+* Fourth, the size of transactions that will take place on Hyperloot layer over Ethereum.  These can be: (exchange, barter, loan, collateral, custody).  
 
 
 ## What is the need for your token?
