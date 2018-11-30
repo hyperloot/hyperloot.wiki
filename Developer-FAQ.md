@@ -89,6 +89,6 @@ In-game asset inflation, is a very serious issue.  This is one of the reasons wh
 
 ## Are you open source?
 
-Yes.  Our protocol and wallet are open source.  However not all products inside hyperloot stack are open source.  Hyperloot marketplace and betting services are privately held and are not open source.
+Yes.  Our protocol and wallet are open source.  However not all products inside hyperloot stack are open source.  Hyperloot marketplace and for-profit services are privately held and are not open source.
 
 
