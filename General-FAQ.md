@@ -38,11 +38,11 @@ Hyperloot products launched:
 Launched products, does not mean that's all we have in store.  We are constantly building out new/better versions of our software.
 Products in development:
 3.	P2P marketplace – a web-based environment to list, exchange, buy or sell in-game items. 
-4.	Esports platform  – a news feed and betting platform for Esports tournaments. 
+4.	Esports platform  – a news feed and skin fantasy esports platform for Esports tournaments. 
 
 ## Can you illustrate use-cases that Hyperloot would enable?
 
-1.	Users or game developers can rent a healer for the hour of farming, or betting on PvP duels. 
+1.	Users or game developers can rent a healer for the hour of farming. 
 2.	Users can own a shop and place items there for other gamers to buy 
 3.	Users can own hunting grounds a receive a certain percentage of loot harvested
 4.	Users can rent out their equipment or other type of virtual assets
@@ -80,7 +80,7 @@ We will not have an ICO.  There will be a private placement of HLT tokens to sel
 Tokenized  in-game items retain value and can be traded cross-game. That might sound like a bunch of gibberish, so let’s get down to it. 
 
 Today your in-game virtual world economy is sealed off from the other games. Seems pretty logical, but that cuts of profit pools from one another. Imagine a magical way where all game economies are interconnected. Moreover every item has a real value and can rise or fall in price. That, in turn, increases capitalization of any involved economy as now it is essentially publicly trading. Imagined? Well, that’s Hyperloot.  We provide:
-•	Engagement – we provide items betting on the outcome of the Esporting events which drive huge level of engagement.
+•	Engagement – we provide skin game of skill competitions for the Esport events outcome which drive huge level of engagement.
 •	Price discovery – tokenized items open up an opportunity true cross-game price discovery 
 •	Marketing and user acquisition –  Today game users acqusition costs are so high that in most cases result in negative NPV from marketing inniatives.  We provide a whole new toolbox for marketer to cross-promote and stop paying over-the-top for installs to Google and Facebooks
 •	Community – gamers are much likely to be attracted to something they can earn with less RNG. Your own community and new players engagement level rise if players see the value behind their actions in-game.  Hyperloot is essentially a way to co-create games which is what every community out there wants (just look at Steam reviews). 
@@ -111,7 +111,7 @@ There are a number of differences:
 2.	Our aim, is to the drive the adoption of the blockchain based property rights and Hyperloot infrastructure
 3.	Foundation code is open sourced.  However there are many for profit entities that are building their solutions on top of our protocol 
 4.	We are just distributed code, standards, liquidity and tokenization protocol for in-game items. (That means anyone can issue crypto-backed assets and utilize them infinitely, not just securely trade existing assets tied to a token within some blockchain system. It is all based on a backend that can issue tokens according to the stake and the items. You can trade them as well, but that’s just the part of it.)
-5.	We provide whitelabel market place and betting platform as a service to game developers and entrepreneurs
+5.	We provide whitelabel market place and fantasy esports platform as a service to game developers and entrepreneurs
 6.	We are a universal solution that can be merged with other tokens. That is aimed at creating a unified profit pool and a peer-to-peer marketplace. 
 7.	Unlike others, we do not force you to use our token as an “exclusive” means of exchange on our protocol.  In fact you can use ETH or BTC to buy anything that was created and sold on HyperLoot.   Our token is used for staking (i.e. zero transaction fees), masternode purchase, and discounts.
 8.	We had zero pre-mine, all token mining began no ICO, we’re not promising to make trade possible sometime, requiring X million dollars while changing nothing on the market. We are here to make private property of in-game items a reality. 
