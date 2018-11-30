@@ -28,7 +28,7 @@ Hyperloot is a set of products (open protocol, wallet, p2p marketplace, esport p
 ## Why do you use Ethereum? 
 
 Ethereum is the most proven platform for blockchain development. Contrary to the popular opinion, solutions based on Ethereum do not hit performance bottlenecks until late in the adoption cycle. 
-Choosing between developing a secondary and lesser quality infrastructure and utilizing Ethereum we chose the latter. It is giving us everything we need to make Hyperloot a protocol standard for in-game emission, p2p betting and trading of in-game items.
+Choosing between developing a secondary and lesser quality infrastructure and utilizing Ethereum we chose the latter. It is giving us everything we need to make Hyperloot a protocol standard for in-game emission, p2p item games and trading of in-game items.
 
 
 ## Can other blockchain create in-game assets? Can I create in-game assets using blockchain other than Ethereum?
@@ -67,9 +67,9 @@ Technically Hyperloot allows for this but asset are created by developers. After
 Yes, you can do that on any marketplace utilizing Hyperloot protocol. First self-developed market will be available in late December-January. 
 
 
-## How does digital asset betting work?
+## How does digital asset analytics game work?
 
-You can choose a provider and place a bet on any Esports competition. Bets are taken in the shape of in-game items, supported by Hyperloot protocol, and according to the betting rules specified by betting operator. Hyperloot protocol integrates with betting operator and facilitates riskless and fair betting process. 
+You can choose a provider and place a bet on any Esports competition. Bets are taken in the shape of in-game items, supported by Hyperloot protocol, and according to the rules specified by the operator. 
 
 ## What is cross-game trading?
 
