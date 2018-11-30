@@ -11,20 +11,20 @@ Hyperloot stands at the intersection of Gaming, Gambling and Financial services 
 
 ## What is your go to market strategy? 
 
-Our go to market strategy is esports betting with in-game assets.    Betting needs property rights and unlike items exchange that can happen inside captive publisher markets.  At the same time, esports betting with items stimulates huge level of engagement among hardcore users.   Third many smaller, subscale publishers can “piggy back” on steam/blizzard esports, while providing their items as a merchandize for betting on CSGO or Dota2.
+Our go to market strategy is esports game of skill with in-game assets. It happens at esporting events letting you compete against other people in regards to the outcome of events. This needs property rights and unlike items exchange that can happen inside captive publisher markets.  At the same time, fantasy esports analytics game with items stimulates huge level of engagement among hardcore users. 
 
 Our go to market plan consists of four elements:
  
 * First, we start with emission in-game assets and intend to create an attractive catalogue of digital offerings. This will be done through attracting indie game developers, integrating existing blockchain games, various collectibles and virtual reality & 3D assets. 
 * Second, we integrate first crypto auction for ERC20 and ERC721 tokens and will initiate integration plan with any other marketplace that would want to integrate with us.
 * Third, we launch barter exchange app for distribution via Apple Store and Google Play, of zero fee in-game assets between gamers where property rights are managed on Ethereum blockchain (and not centralized how it currently done today), targeting gamer hangouts and similar web portals. No fiat or crypto currency will be viable (NOT sure if we want to write the later) 
-* Fourth we launch an Esport betting with in-game assets and Hyperloot banking operations.
+* Fourth we launch an Esport analytics game with in-game assets and Hyperloot banking operations.
 
 ## What is your business strategy?
 
 We don't expect Steam and Blizzard to adopе this technology quickly, if ever. Moreover? we expect them to kill any strong initiatives just as it happened with WAX/Opskins.
 
-Our strategy is built around niche adoption: capturing (esports betting, AR/VR games, and barter markets inside gamer's hangouts)   
+Our strategy is built around niche adoption: capturing (esports analytics game, AR/VR games, and barter markets inside gamer's hangouts)   
 
 We want to positioning Hyperloot as leading emission protocol, backing standard and zero fee transfer solution between gamers.
 
@@ -33,17 +33,17 @@ We want to positioning Hyperloot as leading emission protocol, backing standard 
 
 We have b2b plan for game developers: targeting United States, Canada, Australia, New Zealand, Singapore, Hong Kong, United Kingdom, Holland, Ireland, South Africa, Iceland, Switzerland, Norway, Sweden, Finland and Denmark.   We have developed a b2b sales funnel and currently testing developer acquisition hypothesis. For Latin America we have a separate go-to market plan and local representatives as we consider it to be a great place for early adoption. 
 
-Our b2c strategy consist of attracting hardcore gamers to our betting product.  We have different geographical target list for b2c gamers focusing on Japan, China, United States, United Kingdom, France, Australia, Canada, New Zealand, Ireland, Singapore, Norway, Finland and Hong Kong.  We plan to attract clients via free betting offers, item airdrops, media channels and education.       
+Our b2c strategy consist of attracting hardcore gamers to our esports analytics game product.  We have different geographical target list for b2c gamers focusing on Japan, China, United States, United Kingdom, France, Australia, Canada, New Zealand, Ireland, Singapore, Norway, Finland and Hong Kong.  We plan to attract clients via free gamified offers, item airdrops, media channels and education.       
 
 
 ## What is the cost of client acquisition? 
 
-We do not disclose our client acqustion costs.  That said,  Hyperloot is predominantly a business to business solution.  We work with partners that service retail clients: like game developers, marketplaces or betting operators. We also focus on b2c space. The cost of clients acquisition for b2b and b2c markets varies greatly depending on the segment within which we operate. 
+We do not disclose our client acqustion costs.  That said,  Hyperloot is predominantly a business to business solution.  We work with partners that service retail clients: like game developers, marketplaces or liquidity operators. We also focus on b2c space. The cost of clients acquisition for b2b and b2c markets varies greatly depending on the segment within which we operate. 
 
 
 ## Can you illustrate USE-CASES that Hyperloot would enable?
 
-1. Users or game developers can rent a healer for the hour of farming, or betting on PvP duels. 
+1. Users or game developers can rent a healer for the hour of farming. 
 1. Users can own a shop and place items there for other gamers to buy 
 1. Users can own hunting grounds a receive a certain percentage of loot harvested
 1. Users can rent out their equipment or other type of virtual assets
@@ -53,7 +53,7 @@ We do not disclose our client acqustion costs.  That said,  Hyperloot is predomi
 
 ## How will this be beneficial for the gaming industry as a whole?
 
-Ownership of assets, allows users to be more engaged and in charge of their experience. Use them for betting, trading, sharing and creating a unified profit pool.  In turn, increased engagement drives more revenue.
+Ownership of assets, allows users to be more engaged and in charge of their experience. Use them for waging, trading, sharing and creating a unified profit pool.  In turn, increased engagement drives more revenue.
 
 ## Why will new income from trading and emission compensate for the losses of lootbox sales?
 
@@ -68,7 +68,7 @@ Despite the fact that we are protocol, we do understand that it is important to 
 
 Hyperloot is focused on two different industries:  gambling and gaming. 
 
-1. Gambling is related to esport betting, using in-game assets.We are targeting professional and semi-professional esporting events.
+1. Gambling is related to esport analytics game using in-game assets. We are targeting professional and semi-professional esporting events.
 2. Gaming is related to in-game items emission and riskless p2p exchange. We targeting multi-player games, AR/VR games, collectibles. 
 
 
