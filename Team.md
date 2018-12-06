@@ -1,6 +1,6 @@
 | Photo | Name | Position | Description | Link |
 |----|-----|------|------|----------|
-|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/ex.png)| Evgeniy Khata |CEO / Acceleration |ex-BCG, KPMG, Cybertrust capital, serial entrepreneur |[LinkedIn](https://www.linkedin.com/in/gene-xata-8b1b9816/)|
+|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/ex.png)| Evgeniy Khata |Board Member/Acceleration |ex-BCG, KPMG, Cybertrust capital, serial entrepreneur |[LinkedIn](https://www.linkedin.com/in/gene-xata-8b1b9816/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/av.png)| Alex Vasilenka |Co-founder / CRO |15+ years of game development expertise | [LinkedIn](https://www.linkedin.com/in/alex-vasilenka-21788b22/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/mga.png)| Marcelo Garcia |HyperLoot Foundation |Crypto Explorers, UN, TEDx, World Economic Forum |[LinkedIn](https://www.linkedin.com/in/marcelogarcia/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/sm.png)| Sam Mcculloch |Strategy & BizDev |Partner at Smarter Ledgers |[LinkedIn](https://www.linkedin.com/in/ssmcculloch/)|
