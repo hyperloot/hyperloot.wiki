@@ -79,9 +79,9 @@ and govern the development of Hyperloot DAO.
 
 Yes, you can. But we would advise considering carefully if that fits the design of your game. Hyperloot is meant to change the paradigm to a healthier relationship between developers and their community. Participating means you want your players to share these ideology and feel valued. We are all for it as long as everyone’s happy. 
 
-Is it mandatory to use only Hyperloot token?
+## Is it mandatory to use only Hyperloot token?
 
-## No.  We are not like other products in this space, monopoly in-game currencies.   You can use pretty much any any tokens (WAX, ENJIN, FLIP, USDT) as long as our interfaces are compatible. 
+No.  We are not like other products in this space, monopoly in-game currencies.   You can use pretty much any any tokens (WAX, ENJIN, FLIP, USDT) as long as our interfaces are compatible. 
 
 ## Wouldn’t inflation of the in-game items, make such assets worthless?
 
