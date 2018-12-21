@@ -9,11 +9,11 @@ Free market and private property is what makes the world go round.  Entrepreneur
 ## What is the need for HLT token?
 
 HLT token is the lifeblood of Hyperloot protocol stack. It serves as a licensing unit for protocol usage.  HLT is needed for:  
-•	Staking.  Think as a Binance token with 100% discount.  Basically you get zero transaction fees for stacking HLT 
+* Staking.  Think as a Binance token with 100% discount.  Basically you get zero transaction fees for stacking HLT 
 Discount:  All items created on HyperLoot protocol have a minimum discount of 10%.  We stimulate consumers buy items with HLT by providing them this discount.  So you want to buy a lasser gun, you can safe 10% if you buy it with HLT.
-•	MasterNodes.   HLT is the only funding way to purchase master node tokens (HLTM)
-•	Long tail liquidity.  We plan to utilize HLT token to power relays for price discovery of long tail items.
-•	Governance.  HLT voting is the governance mechanism for the Estonian Foundation (i.e. create and upvote developer proposals).
+* MasterNodes.   HLT is the only funding way to purchase master node tokens (HLTM)
+* Long tail liquidity.  We plan to utilize HLT token to power relays for price discovery of long tail items.
+* Governance.  HLT voting is the governance mechanism for the Estonian Foundation (i.e. create and upvote developer proposals).
   
 
 ## Why will HLT grow in price?
@@ -51,8 +51,10 @@ Products in development:
 
 ## If Publishers already have successful marketplaces, why anybody would use Hyperloot?  
 
-Some progressive publishers like Valve do have very successful marketplaces like Steam. However, they have two drawbacks: 1) they charge 50% transaction fees.  
-2)  when you end up wanting to sell your STUFF.  You can only do it for “steam credits”, or future purchases, not cash. 
+Some progressive publishers like Valve do have very successful marketplaces like Steam. However, they have two drawbacks: 
+
+* They charge 50% transaction fees.  
+* When you end up wanting to sell your STUFF.  You can only do it for “steam credits”, or future purchases, not cash. 
 
 Hyperloot is not a centralized solution.  We are an Ethereum based decentralized protocol.  So you don’t have to trust any central authority for  assets emission, custody and trading. Additionally, Hyperloot does not limit your ability to connect with any other marketplaces, not do we impose on your our crypto currency.   We also co-fund game development, you can find information in our FAQ regarding Hyperloot development fund. 
 
@@ -80,11 +82,11 @@ We will not have an ICO.  There will be a private placement of HLT tokens to sel
 Tokenized  in-game items retain value and can be traded cross-game. That might sound like a bunch of gibberish, so let’s get down to it. 
 
 Today your in-game virtual world economy is sealed off from the other games. Seems pretty logical, but that cuts of profit pools from one another. Imagine a magical way where all game economies are interconnected. Moreover every item has a real value and can rise or fall in price. That, in turn, increases capitalization of any involved economy as now it is essentially publicly trading. Imagined? Well, that’s Hyperloot.  We provide:
-•	Engagement – we provide skin game of skill competitions for the Esport events outcome which drive huge level of engagement.
-•	Price discovery – tokenized items open up an opportunity true cross-game price discovery 
-•	Marketing and user acquisition –  Today game users acqusition costs are so high that in most cases result in negative NPV from marketing inniatives.  We provide a whole new toolbox for marketer to cross-promote and stop paying over-the-top for installs to Google and Facebooks
-•	Community – gamers are much likely to be attracted to something they can earn with less RNG. Your own community and new players engagement level rise if players see the value behind their actions in-game.  Hyperloot is essentially a way to co-create games which is what every community out there wants (just look at Steam reviews). 
-•	New Funding Model.    It is hard for an indie developer to acquire funds today. Aside from providing partial funding with our fund, you can issue items to let people buy and trade them pre-release.
+* Engagement – we provide skin game of skill competitions for the Esport events outcome which drive huge level of engagement.
+* Price discovery – tokenized items open up an opportunity true cross-game price discovery 
+* Marketing and user acquisition –  Today game users acqusition costs are so high that in most cases result in negative NPV from marketing inniatives.  We provide a whole new toolbox for marketer to cross-promote and stop paying over-the-top for installs to Google and Facebooks
+* Community – gamers are much likely to be attracted to something they can earn with less RNG. Your own community and new players engagement level rise if players see the value behind their actions in-game.  Hyperloot is essentially a way to co-create games which is what every community out there wants (just look at Steam reviews). 
+* New Funding Model.    It is hard for an indie developer to acquire funds today. Aside from providing partial funding with our fund, you can issue items to let people buy and trade them pre-release.
 
 
 ## Why does the gaming market need Hyperloot? 
@@ -98,9 +100,9 @@ Overall, with the lootboxes business model, under risk of being declared to be g
 Even in regards to Steam description, e.g. your own account that you are responsible for protecting and safekeeping, where are all of your $60 AAA games stored, the following is stated in Steam (largest gaming marketplace) [agreement](https://store.steampowered.com/eula/290730_eula_0?eulaLang=english): 
 “The Game User is prohibited from performing the following actions with any in-game objects, values, services, in-game currency without the personal permission from the Possessor of Rights:
 exchange of any in-game objects, values, services, in-game currency for any real-world values;
-1.	sale of services outside of the game and / or for real-world values, including cash;
-2.	purchase of services outside of the game and / or for real-world values, including cash;
-3.	distribution of information about the user's intention to commit the above mentioned actions both by the User and by any third party.”   
+1.	Sale of services outside of the game and / or for real-world values, including cash;
+2.	Purchase of services outside of the game and / or for real-world values, including cash;
+3.	Distribution of information about the user's intention to commit the above mentioned actions both by the User and by any third party.”   
 Other marketplace follow suit, as Valve was the first to come up with these rules. Do you own and can trade you skins in Overwatch? No. Rainbow Six Siege? No. Fortnite? You guessed it. 
 
 
