@@ -9,11 +9,11 @@ Free market and private property is what makes the world go round.  Entrepreneur
 ## What is the need for HLT token?
 
 HLT token is the lifeblood of Hyperloot protocol stack. It serves as a licensing unit for protocol usage.  HLT is needed for:  
-o Staking.  Think as a Binance token with 100% discount.  Basically you get zero transaction fees for stacking HLT 
-o Discount:  All items created on HyperLoot protocol have a minimum discount of 10%.  We stimulate consumers buy items with HLT by providing them this discount.  So you want to buy a lasser gun, you can safe 10% if you buy it with HLT.
-o MasterNodes.   HLT is the only funding way to purchase master node tokens (HLTM)
-o Long tail liquidity.  We plan to utilize HLT token to power relays for price discovery of long tail items.
-o Governance.  HLT voting is the governance mechanism for the Estonian Foundation (i.e. create and upvote developer proposals).
+•	Staking.  Think as a Binance token with 100% discount.  Basically you get zero transaction fees for stacking HLT 
+Discount:  All items created on HyperLoot protocol have a minimum discount of 10%.  We stimulate consumers buy items with HLT by providing them this discount.  So you want to buy a lasser gun, you can safe 10% if you buy it with HLT.
+•	MasterNodes.   HLT is the only funding way to purchase master node tokens (HLTM)
+•	Long tail liquidity.  We plan to utilize HLT token to power relays for price discovery of long tail items.
+•	Governance.  HLT voting is the governance mechanism for the Estonian Foundation (i.e. create and upvote developer proposals).
   
 
 ## Why will HLT grow in price?
