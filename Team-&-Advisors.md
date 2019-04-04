@@ -2,7 +2,7 @@
 
 | Photo | Name | Position | Description | Link |
 |----|-----|------|------|----------|
-|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/ex.png)| Eugene Xata |Board Member / Acceleration |ex-BCG, KPMG, Cybertrust capital, serial entrepreneur |[LinkedIn](https://www.linkedin.com/in/gene-xata-8b1b9816/)|
+|![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/ex.png)| Eugene Xata |Board Member / Acceleration |ex-BCG, KPMG, Cybertrust capital, serial entrepreneur |[LinkedIn](https://www.linkedin.com/in/eugene-xata-8b1b9816/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/av.png)| Alex Vasilenka |Co-founder / CRO |15+ years of game development expertise | [LinkedIn](https://www.linkedin.com/in/alex-vasilenka-21788b22/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/ec.png)| Antony Conrad | Partnership | An avid gamer and an MBA graduate, Anthony is making HyperLoot happen in both Americas. | [LinkedIn](https://www.linkedin.com/in/canthonyconrad/)||![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/sm.png)| Sam Mcculloch |Strategy & BizDev |Partner at Smarter Ledgers |[LinkedIn](https://www.linkedin.com/in/ssmcculloch/)|
 |![Image alt](https://raw.githubusercontent.com/hyperloot/hyperloot/master/team/us.png)| Julia Su| China Market | 10+ years of experience in Chinese market bizdev |hidden|
